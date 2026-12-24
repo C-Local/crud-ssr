@@ -1,4 +1,4 @@
-# Next.js CRUD App
+# CRUD SSR
 
 A task manager that demonstrates the four CRUD operations (create, read, update, and delete) with Next.js, React, and a small built-in API. The task list is rendered on the server.
 
