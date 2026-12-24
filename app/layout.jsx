@@ -7,7 +7,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "CRUD App",
+  title: "CRUD SSR",
   description: "By Christian",
 };
 
